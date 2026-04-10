@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Frames and Iframe Demo</title>
+</head>
+
+<frameset cols="50%,50%,50%">
+
+
+
+    <frame src='data:text/html,
+        <html>
+                    <h2>HTML Frames / Iframe Demo</h2>
+            <p>Frameset and Iframe</p>
+        </body>
+        </html>'>
+
+   
+    <frame src='data:text/html,
+        <html>
+        <body>
+
+            <h3 align="center">Wikipedia</h3>
+            <iframe src="https://www.wikipedia.org/"
+                    width="100%" height="250"></iframe>
+
+            <br><br>
+
+            <h3 align="center">Embedded Google Map</h3>
+            <iframe src="https://www.google.com/maps?q=Nagpur&output=embed"
+                    width="100%" height="250"></iframe>
+
+            <br><br>
+
+            <h3 align="center">Another Webpage</h3>
+            <iframe src="https://aniwaves.ru/home"
+                    width="100%" height="200"></iframe>
+
+        </body>
+        </html>'>
+
+</frameset>
+
+</html>
